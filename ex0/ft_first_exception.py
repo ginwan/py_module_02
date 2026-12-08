@@ -9,8 +9,8 @@ def test_temperature() -> None:
         valid_input = input_temperature("25")
         print("Input data is '25'")
         print(f"Temperature is now {valid_input}°C\n")
-    except ValueError:
-        print("Error: Invalid temperature value")
+    except ValueError as e:
+        print(f"Caught input_temperature error: {e}\n")
     try:
         input_temperature("abc")
     except ValueError as e:
